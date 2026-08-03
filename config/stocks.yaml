@@ -1,0 +1,47 @@
+tickers:
+  - AAPL
+  - MSFT
+  - NVDA
+  - AMZN
+  - GOOGL
+  - META
+  - TSLA
+  - AVGO
+  - ORCL
+  - CRM
+
+  - JPM
+  - BAC
+  - WFC
+  - GS
+  - MS
+
+  - JNJ
+  - PFE
+  - MRK
+  - ABBV
+  - UNH
+
+  - XOM
+  - CVX
+  - COP
+  - SLB
+  - EOG
+
+  - WMT
+  - COST
+  - HD
+  - MCD
+  - NKE
+
+  - CAT
+  - BA
+  - GE
+  - HON
+  - UPS
+
+  - KO
+  - PEP
+  - PG
+  - DIS
+  - VZ

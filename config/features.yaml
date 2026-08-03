@@ -1,0 +1,5 @@
+features:
+  previous_day_return: true
+
+target:
+  next_day_return: true
